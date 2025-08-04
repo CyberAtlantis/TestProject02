@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\lib\\leetlib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:lib\\leetlib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\LIB\\DX\\INCLUDE\\STRSAFE.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:LIB\\DX\\INCLUDE\\STRSAFE.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "leetlib.cpp",
+              "DocumentMoniker": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\lib\\leetlib.cpp",
+              "RelativeDocumentMoniker": "lib\\leetlib.cpp",
+              "ToolTip": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\lib\\leetlib.cpp",
+              "RelativeToolTip": "lib\\leetlib.cpp",
+              "ViewState": "AgIAAFIDAAAAAAAAAAAmwGEDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-04T06:30:20.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQBAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T05:40:55.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "strsafe.h",
+              "DocumentMoniker": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\lib\\dx\\Include\\strsafe.h",
+              "RelativeDocumentMoniker": "lib\\dx\\Include\\strsafe.h",
+              "ToolTip": "C:\\Users\\balaz\\Downloads\\zadani C\u002B\u002B Programmer\\space invaders\\lib\\dx\\Include\\strsafe.h",
+              "RelativeToolTip": "lib\\dx\\Include\\strsafe.h",
+              "ViewState": "AgIAAMsVAAAAAAAAAAAuwNoVAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T05:43:38.415Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
